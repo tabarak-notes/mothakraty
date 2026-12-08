@@ -16,7 +16,7 @@ body{
 }
 h1,h2,h3,.display{font-family:"Reem Kufi","Tajawal",serif; font-weight:600; line-height:1.35; margin:0}
 a{color:inherit; text-decoration:none}
-img{max-width:100%; display:block}
+img{max-width:100%; height:auto; display:block}
 .wrap{max-width:1180px; margin:0 auto; padding:0 14px}
 
 /* header */
