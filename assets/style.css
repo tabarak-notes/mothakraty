@@ -147,3 +147,5 @@ img{max-width:100%; height:auto; display:block}
 .site-foot p{margin:0 0 6px}
 .legal{border-top:1px solid rgba(255,255,255,.12); margin-top:6px; padding-top:12px; font-size:11.5px; color:#94a3b8}
 .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+
+[hidden]{display:none !important}
