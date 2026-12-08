@@ -4,6 +4,6 @@ window.SITE = {
   "price_bundle": 150,
   "currency": "ج.م",
   "whatsapp": "201130043206",
-  "site_url": "",
+  "site_url": "https://tabarak-notes.github.io/mothakraty",
   "updated": "ديسمبر ٢٠٢٦"
 };
