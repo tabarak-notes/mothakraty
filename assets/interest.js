@@ -38,7 +38,8 @@
   var links = document.querySelectorAll("[data-wa]");
   if (!links.length) return;
   var s = get();
-  var srcKey = s.src || fromReferrer();
+  var urlSrc = (new URLSearchParams(location.search).get("src") || "").toLowerCase();
+  var srcKey = urlSrc && SRC_AR[urlSrc] ? urlSrc : (s.src || fromReferrer());
   var srcText = SRC_AR[srcKey] || SRC_AR.other;
   var grade = (links[0].getAttribute("data-grade") || "").trim();
   var note = (links[0].getAttribute("data-note") || "").trim();
