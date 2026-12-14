@@ -77,10 +77,10 @@ img{max-width:100%; height:auto; display:block}
 .card h3{font-size:14.5px; font-family:"Tajawal",sans-serif; font-weight:700; line-height:1.45;
   min-height:2.9em; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
 .card .meta{font-size:12.5px; color:var(--muted); display:flex; gap:6px; flex-wrap:wrap}
-.card .meta span:last-child{font-size:13.5px; letter-spacing:.05em; color:var(--ink-2); font-weight:600}
+.card .meta span:last-child{font-size:15px; letter-spacing:.055em; color:var(--ink-2); font-weight:700}
 .card .meta i{font-style:normal; opacity:.5}
 .price-row{display:flex; align-items:center; justify-content:space-between; margin-top:auto; gap:6px}
-.price{font-weight:700; font-size:15.5px; letter-spacing:.04em; color:var(--ink); background:var(--gold-soft);
+.price{font-weight:700; font-size:16.5px; letter-spacing:.05em; color:var(--ink); background:var(--gold-soft);
   border-radius:8px; padding:2px 9px; white-space:nowrap}
 .price small{font-weight:600; font-size:11px; color:#7a6224}
 .btn-wa{display:inline-flex; align-items:center; justify-content:center; gap:6px; background:var(--wa);
@@ -122,7 +122,7 @@ img{max-width:100%; height:auto; display:block}
 .spec{display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin:0 0 16px}
 @media(min-width:520px){.spec{display:flex; flex-wrap:wrap}}
 .spec div{background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:8px 13px; font-size:13px; text-align:center}
-.spec div b{display:block; font-size:21px; line-height:1.5; letter-spacing:.055em; color:var(--ink)}
+.spec div b{display:block; font-size:25px; line-height:1.45; letter-spacing:.06em; color:var(--ink)}
 .spec div span{color:var(--muted); font-size:11.5px}
 .cta-row{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:8px}
 .cta-row .btn-wa{padding:12px 20px; font-size:15px}
